@@ -1,4 +1,4 @@
-```markdown
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=16,8,24&height=260&section=header&text=FILE%20TO%20LINK&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Instant%20Telegram%20Cloud%20Sharing&descAlignY=68&descSize=24&descAlign=50" width="100%"/>
