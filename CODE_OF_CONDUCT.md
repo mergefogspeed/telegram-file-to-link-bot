@@ -105,11 +105,7 @@ Unlike other bots that limit file sizes or force you to wait in queues, this bot
 
 <div align="center">
 
-<img src="https://placehold.co/1200x600/10002B/C77DFF?text=Your+Bot+Screenshot+Here+%E2%80%94+Replace+This+Image" width="90%" alt="Telegram File To Link — Preview"/>
-
-<br/><br/>
-
-*Drop a screenshot of the bot chat or the download webpage here — recommended size: 1200×600.*
+<img width="1280" height="720" alt="maxresdefault - 2026-12-05T172327 372" src="https://github.com/user-attachments/assets/c6c8448b-6320-4ca4-a370-e918274f308e" />
 
 </div>
 
